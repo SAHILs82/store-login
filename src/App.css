@@ -1,0 +1,132 @@
+/* App container */
+.app {
+  font-family: "Inter", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  padding: 20px;
+}
+
+/* Login Card */
+.login-container {
+  background: #ffffff;
+  width: 360px;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.login-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Header Title */
+.login-container h2 {
+  text-align: center;
+  color: #0d47a1;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Input fields */
+input {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 10px 0;
+  border: 1px solid #cfd8dc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 4px rgba(25, 118, 210, 0.3);
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 10px 0;
+  margin-top: 15px;
+  background-color: #1976d2;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #1565c0;
+  transform: translateY(-1px);
+}
+
+/* Logout button */
+.logout-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background-color: #e53935;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #c62828;
+}
+
+/* Store list section */
+.store-list {
+  margin-top: 40px;
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  width: 360px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.store-list h3 {
+  margin-bottom: 10px;
+  color: #0d47a1;
+}
+
+.store-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.store-list li {
+  padding: 10px;
+  border-bottom: 1px solid #e3f2fd;
+  font-size: 15px;
+  color: #37474f;
+}
+
+.store-list li:last-child {
+  border-bottom: none;
+}
+
+/* Error message */
+.error {
+  color: #d32f2f;
+  margin-top: 10px;
+  font-size: 14px;
+  background: #ffebee;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border-left: 4px solid #c62828;
+}
