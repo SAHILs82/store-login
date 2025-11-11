@@ -1,0 +1,114 @@
+/* Container styling for StorePage */
+body {
+  background-color: #0c0c0c !important;
+}
+.store-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background-color: #1e293b; /* dark navy background */
+  color: #e2e8f0; /* light text for contrast */
+  border-radius: 12px;
+  padding: 25px 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+  transition: all 0.3s ease-in-out;
+}
+
+.store-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Store Title */
+.store-container h1 {
+  font-size: 1.8rem;
+  color: #60a5fa; /* soft blue highlight */
+  margin-bottom: 15px;
+  border-bottom: 2px solid #334155;
+  padding-bottom: 10px;
+}
+
+/* Labels like "ID:", "Catalog:" etc. */
+.store-container strong {
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+/* Paragraphs for info lines */
+.store-container p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+/* Add spacing and subtle borders */
+.store-container p:not(:last-child) {
+  border-bottom: 1px solid #334155;
+  padding-bottom: 6px;
+}
+
+/* Catalog details card */
+.catalog-card {
+  margin-top: 25px;
+  background-color: #0f172a; /* slightly darker than store card for contrast */
+  border-radius: 10px;
+  padding: 20px 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  color: #e2e8f0;
+  transition: all 0.3s ease-in-out;
+  border: 1px solid #1e293b;
+}
+
+/* Hover effect for catalog */
+.catalog-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.45);
+}
+
+/* Catalog title */
+.catalog-card h2 {
+  font-size: 1.4rem;
+  color: #60a5fa;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #334155;
+  padding-bottom: 8px;
+}
+
+/* Text styling inside catalog */
+.catalog-card p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 6px;
+}
+
+.catalog-card p:last-child {
+  border-bottom: none;
+}
+
+/* Label text color (for strong tags) */
+.catalog-card strong {
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+/* Responsive styling for smaller screens */
+@media (max-width: 600px) {
+  .catalog-card {
+    padding: 18px;
+  }
+  .catalog-card h2 {
+    font-size: 1.2rem;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .store-container {
+    margin: 20px;
+    padding: 20px;
+  }
+  .store-container h1 {
+    font-size: 1.5rem;
+  }
+}

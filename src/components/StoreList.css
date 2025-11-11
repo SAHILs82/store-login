@@ -1,0 +1,106 @@
+/* Container for the full store list */
+ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 0;
+  margin: 20px auto;
+  list-style: none;
+  max-width: 1000px;
+}
+
+/* Each store card */
+li {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 16px 18px;
+  transition: all 0.25s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Store title and catalog info */
+li strong {
+  font-size: 1.05rem;
+  color: #222;
+}
+
+li p,
+li span {
+  margin: 4px 0;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+/* Buttons common style */
+#catalog,
+#stores {
+  margin-top: 8px;
+  background-color: #077bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease-in-out, transform 0.1s ease-in-out;
+}
+
+#catalog-detail
+{
+    margin-top:8px;
+    background:"#f8f9fa";
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#catalog:hover,
+#stores:hover {
+  background-color: #005fcc;
+  transform: scale(1.03);
+}
+
+#catalog:disabled {
+  background-color: #9bbcf2;
+  cursor: not-allowed;
+}
+
+/* Link (Open Store) */
+#stores {
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+/* Catalog details box under each card */
+li div {
+  margin-top: 10px;
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+li div p {
+  margin: 4px 0;
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+  ul {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  ul {
+    grid-template-columns: 1fr;
+  }
+}

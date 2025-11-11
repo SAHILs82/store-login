@@ -6,7 +6,7 @@
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  background: #090909;
   padding: 20px;
 }
 
@@ -71,21 +71,29 @@ button:hover {
   transform: translateY(-1px);
 }
 
-/* Logout button */
+/* Logout button — top-right, clean and professional */
 .logout-btn {
-  position: absolute;
+  position: fixed;
   top: 15px;
   right: 20px;
-  background-color: #e53935;
-  border-radius: 6px;
-  padding: 8px 14px;
-  font-size: 14px;
+  background-color: #007bff; /* same as your main theme */
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  font-size: 13px;
   font-weight: 500;
-  transition: background 0.3s ease;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+  z-index: 1000;
 }
 
 .logout-btn:hover {
-  background-color: #c62828;
+  background-color: #005fcc; /* slightly darker blue */
+}
+
+.logout-btn:active {
+  background-color: #004999; /* deeper on click */
 }
 
 /* Store list section */
