@@ -16,6 +16,10 @@ export async function login(username, password) {
     throw new Error("invalid username or password");
   }
   const data = await response.json();
+  console.log("Token received:", data);
 
-  return data.access_token;
+  return {
+    token: data.access_token,
+    storeId: data.storeId ?? null,
+  };
 }

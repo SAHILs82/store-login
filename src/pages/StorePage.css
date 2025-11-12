@@ -92,6 +92,88 @@ body {
   font-weight: 600;
 }
 
+/* catagories css here*/
+.catagories-container {
+  margin-top: 30px;
+  background-color: #0f172a; /* dark theme background to match catalog */
+  border-radius: 10px;
+  padding: 20px 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  border: 1px solid #1e293b;
+  color: #e2e8f0;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Title inside categories section */
+.catagories-container h3 {
+  font-size: 1.3rem;
+  color: #38bdf8; /* cyan-blue tone for visual distinction */
+  margin-bottom: 15px;
+  border-bottom: 2px solid #334155;
+  padding-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Each category card box */
+.category-card {
+  background-color: #1e293b;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 15px;
+  border: 1px solid #334155;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  transition: all 0.25s ease;
+}
+
+/* Hover effect for each category */
+.category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  border-color: #60a5fa;
+}
+
+/* Category text layout */
+.category-card p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 5px;
+}
+
+/* Remove bottom border for last item */
+.category-card p:last-child {
+  border-bottom: none;
+}
+
+/* Strong labels (field names) */
+.category-card strong {
+  color: #93c5fd;
+  font-weight: 600;
+  min-width: 120px;
+  display: inline-block;
+}
+
+/* Divider line (hr) styling */
+.category-card hr {
+  border: none;
+  border-top: 1px dashed #475569;
+  margin: 10px 0;
+}
+
+/* Responsive layout adjustments */
+@media (max-width: 600px) {
+  .catagories-container {
+    padding: 16px;
+  }
+  .category-card {
+    padding: 12px;
+  }
+  .catagories-container h3 {
+    font-size: 1.1rem;
+  }
+}
+
 /* Responsive styling for smaller screens */
 @media (max-width: 600px) {
   .catalog-card {

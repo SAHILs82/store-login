@@ -1,12 +1,23 @@
 /* Container for the full store list */
 ul {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 20px;
+  display: flex; /* Use flexbox instead of grid */
+  flex-direction: column; /* Stack items vertically */
+  align-items: center; /* Center them horizontally */
+  gap: 20px; /* Same spacing between cards */
   padding: 0;
-  margin: 20px auto;
+  margin: 40px auto;
   list-style: none;
+  width: 100%;
   max-width: 1000px;
+}
+.center-div {
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 16px 18px;
+  transition: all 0.25s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 /* Each store card */
@@ -53,12 +64,11 @@ li span {
   transition: background 0.2s ease-in-out, transform 0.1s ease-in-out;
 }
 
-#catalog-detail
-{
-    margin-top:8px;
-    background:"#f8f9fa";
-    padding: 10px;
-    border-radius: 5px;
+#catalog-detail {
+  margin-top: 8px;
+  background: "#f8f9fa";
+  padding: 10px;
+  border-radius: 5px;
 }
 
 #catalog:hover,

@@ -1,10 +1,5 @@
 import React, { useState } from "react";
-import {
-  BrowserRouter as Router,
-  Routes,
-  Route,
-  Navigate,
-} from "react-router-dom";
+import { BrowserRouter as Router } from "react-router-dom";
 import LoginPage from "./pages/LoginPage";
 import DashboardPage from "./pages/Dashboard";
 import { login } from "./api/auth";
@@ -14,19 +9,39 @@ import "./App.css";
 
 function App() {
   const port = window.location.port;
+  console.log(port);
   const isStorePort = ["5001", "5002", "5003", "5004", "5005"].includes(port);
-
+  console.log(isStorePort);
   const [token, setToken] = useState(localStorage.getItem("token") || "");
   const [stores, setStores] = useState([]);
 
   const handleLogin = async (username, password) => {
     try {
-      const accessToken = await login(username, password);
+      const { token: accessToken, storeId: backendStoreId } = await login(
+        username,
+        password
+      );
       setToken(accessToken);
       localStorage.setItem("token", accessToken);
 
-      const storeData = await getUserStores(accessToken);
-      setStores(storeData);
+      let userStoreId = backendStoreId || null;
+      let matchedStore = null;
+
+      if (!userStoreId) {
+        const allStores = await getUserStores(accessToken);
+        console.log("🧾 All stores from backend:", allStores);
+        matchedStore = allStores.find(
+          (s) => s.name.toLowerCase() === username.toLowerCase()
+        );
+        if (!matchedStore) {
+          throw new Error("no stores found for this user");
+        }
+        userStoreId = matchedStore.id;
+      } else {
+        matchedStore = await getUserStores(accessToken, userStoreId);
+      }
+      setStores([matchedStore]);
+      console.log(matchedStore);
     } catch (err) {
       alert(err.message);
     }

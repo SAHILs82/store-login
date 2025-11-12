@@ -74,22 +74,26 @@ button:hover {
 /* Logout button — top-right, clean and professional */
 .logout-btn {
   position: fixed;
-  top: 15px;
-  right: 20px;
-  background-color: #007bff; /* same as your main theme */
+  top: 12px;
+  right: 16px;
+  background-color: #007bff;
   color: #fff;
   border: none;
-  padding: 6px 12px;
-  font-size: 13px;
+  padding: 9px 23px;
+  font-size: 12px;
   font-weight: 500;
-  border-radius: 5px;
+  border-radius: 4px;
   cursor: pointer;
-  transition: background 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
   z-index: 1000;
+  width: auto;
+  height: auto;
+  line-height: 1.2;
 }
 
 .logout-btn:hover {
-  background-color: #005fcc; /* slightly darker blue */
+  background-color: #0056b3; /* subtle hover effect */
+  transform: scale(1.05); /* small hover pop */
 }
 
 .logout-btn:active {
